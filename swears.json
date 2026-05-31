@@ -1,0 +1,30 @@
+{
+    "1506693207386361958": {
+        "users": {
+            "1094877411042132089": 9
+        },
+        "notif_channel": null
+    },
+    "guilds": {
+        "1506693207386361958": {
+            "users": {},
+            "notif_channel": 1506693208569286799
+        },
+        "1434996858261868678": {
+            "users": {
+                "1094877411042132089": 2
+            },
+            "notif_channel": null
+        }
+    },
+    "settings": {
+        "version": "V1.5",
+        "pending_announcement": {
+            "message": "\u2705 The swearbot is successfully updated to **V1.5**",
+            "sent_to": [
+                "1434996858261868678",
+                "1506693207386361958"
+            ]
+        }
+    }
+}
